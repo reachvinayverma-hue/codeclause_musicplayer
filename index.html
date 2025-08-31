@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhythm Whisper - Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Rhythm Whisper</h1>
+            <p>Your personal music sanctuary</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Music Player -->
+        <div class="music-player card">
+            <div class="no-track-message">
+                Select a track to start playing
+            </div>
+            
+            <!-- Track Info (hidden initially) -->
+            <div class="track-info" style="display: none;">
+                <div class="track-artwork">🎵</div>
+                <div class="track-details">
+                    <h2 class="track-title">Track Title</h2>
+                    <p class="track-artist">Artist Name</p>
+                </div>
+                <button class="like-button">
+                    <i data-lucide="heart"></i>
+                </button>
+            </div>
+
+            <!-- Progress Bar (hidden initially) -->
+            <div class="progress-section" style="display: none;">
+                <input type="range" class="progress-bar" min="0" max="100" value="0">
+                <div class="time-display">
+                    <span class="current-time">0:00</span>
+                    <span class="total-time">0:00</span>
+                </div>
+            </div>
+
+            <!-- Controls (hidden initially) -->
+            <div class="controls" style="display: none;">
+                <button class="control-btn shuffle-btn">
+                    <i data-lucide="shuffle"></i>
+                </button>
+                <button class="control-btn prev-btn">
+                    <i data-lucide="skip-back"></i>
+                </button>
+                <button class="play-pause-btn">
+                    <i data-lucide="play"></i>
+                </button>
+                <button class="control-btn next-btn">
+                    <i data-lucide="skip-forward"></i>
+                </button>
+                <button class="control-btn repeat-btn">
+                    <i data-lucide="repeat"></i>
+                </button>
+            </div>
+
+            <!-- Volume Control (hidden initially) -->
+            <div class="volume-section" style="display: none;">
+                <i data-lucide="volume-2"></i>
+                <input type="range" class="volume-slider" min="0" max="100" value="75">
+                <span class="volume-display">75</span>
+            </div>
+        </div>
+
+        <!-- Playlist -->
+        <div class="playlist card">
+            <div class="playlist-header">
+                <h3 class="playlist-title">
+                    <i data-lucide="music"></i>
+                    My Playlist
+                </h3>
+                <button class="add-track-btn">
+                    <i data-lucide="plus"></i>
+                    Add Track
+                </button>
+            </div>
+
+            <!-- Search -->
+            <div class="search-section">
+                <div class="search-input-wrapper">
+                    <i data-lucide="search"></i>
+                    <input type="text" class="search-input" placeholder="Search tracks...">
+                </div>
+            </div>
+
+            <!-- Add Track Form (hidden initially) -->
+            <div class="add-track-form" style="display: none;">
+                <input type="text" class="new-track-title" placeholder="Track title">
+                <input type="text" class="new-track-artist" placeholder="Artist name">
+                <input type="number" class="new-track-duration" placeholder="Duration (seconds)">
+                <div class="form-buttons">
+                    <button class="add-btn">Add Track</button>
+                    <button class="cancel-btn">Cancel</button>
+                </div>
+            </div>
+
+            <!-- Playlist Items -->
+            <div class="playlist-items">
+                <!-- Tracks will be dynamically added here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
